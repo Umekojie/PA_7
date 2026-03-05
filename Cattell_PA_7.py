@@ -12,3 +12,6 @@ while active:
     if topping.lower() == "quit":
         active = False
     else:
+        print (f"Adding {topping} to your pizza.")
+        pizza_toppings.append(topping)
+print (f"Your pizza has {pizza_toppings} on it."})
