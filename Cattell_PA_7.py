@@ -7,4 +7,6 @@ pizza_toppings = []
 active = True
 while active:
     topping = input("Enter pizza topping, or enter 'quit' when done.")
-    if topping.lower() == 
+    if topping.lower() == "quit":
+        active = False
+    else:
