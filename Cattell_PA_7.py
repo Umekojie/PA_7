@@ -14,4 +14,4 @@ while active:
     else:
         print (f"Adding {topping} to your pizza.")
         pizza_toppings.append(topping)
-print (f"Your pizza has {pizza_toppings} on it."})
+print (f"Your pizza has {pizza_toppings} on it.")
