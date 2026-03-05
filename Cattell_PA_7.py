@@ -9,6 +9,7 @@ while active:
     topping = input("Enter pizza topping, or enter 'quit' when done.")
     if not isinstance(topping, str):
         print ("Please use text only.")
+        continue
     if topping.lower() == "quit":
         active = False
     else:
