@@ -1,0 +1,8 @@
+"""Pizza toppings 7-4
+Josephine Cattell
+This program will be a loop that prompts the user to pizza toppings until they quit the loop
+as they enter the toppings print they the topping is added to the pizza.
+"""
+pizza_toppings = []
+while True:
+    topping= input("Enter pizza topping, or enter 'quit' when done.")
