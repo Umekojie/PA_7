@@ -4,5 +4,7 @@ This program will be a loop that prompts the user to pizza toppings until they q
 as they enter the toppings print they the topping is added to the pizza.
 """
 pizza_toppings = []
-while True:
-    topping= input("Enter pizza topping, or enter 'quit' when done.")
+active = True
+while active:
+    topping = input("Enter pizza topping, or enter 'quit' when done.")
+    if topping.lower() == 
